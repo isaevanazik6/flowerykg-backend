@@ -20,11 +20,11 @@ public class BouquetMapper {
                 bouquet.getCategoryId(),
                 List.copyOf(bouquet.getTags()),
                 List.copyOf(bouquet.getColorPalette()),
-                bouquet.getSize().name().toLowerCase(),
+                bouquet.getSize().name(),
                 bouquet.isPopular(),
                 bouquet.getImage(),
-                List.copyOf(bouquet.getGallery())
+                List.copyOf(bouquet.getGallery()),
+                bouquet.isHidden()
         );
     }
-
 }
