@@ -45,7 +45,9 @@ public class OrderController {
                                                     {
                                                       "id": 1,
                                                       "customerName": "Jibek",
-                                                      "phone": "+996700123456",
+                                                      "customerPhone": "+996700123456",
+                                                      "mainPhone": "+996555123456",
+                                                      "deliveryDateTime": "2026-04-20T18:30:00",
                                                       "deliveryAddress": "Bishkek, Chuy Avenue 120, apartment 15",
                                                       "comment": "Please call before delivery",
                                                       "status": "NEW",

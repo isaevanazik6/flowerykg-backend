@@ -16,7 +16,7 @@ public class HomeController {
     private final HomePageService homePageService;
 
     @GetMapping
-    @Operation(summary = "Получить данные главной страницы")
+    @Operation(summary = "Get home page data")
     public HomePageModel getHomePage() {
         return homePageService.getHomePage();
     }

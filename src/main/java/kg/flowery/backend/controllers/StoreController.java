@@ -18,7 +18,7 @@ public class StoreController {
     private final StoreService storeService;
 
     @GetMapping
-    @Operation(summary = "Получить все магазины")
+    @Operation(summary = "Get all stores")
     public List<StoreModel> getStores() {
         return storeService.getAll();
     }

@@ -13,7 +13,7 @@ public class OpenApiConfig {
         return new OpenAPI()
                 .info(new Info()
                         .title("Flowery KG API")
-                        .description("Базовый backend API для витрины цветочного магазина")
+                        .description("Basic backend API for a flower shop's online store")
                         .version("v1"));
     }
 }

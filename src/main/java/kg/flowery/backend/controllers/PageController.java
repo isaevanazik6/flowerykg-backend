@@ -15,26 +15,26 @@ public class PageController {
     private final StaticPageService staticPageService;
 
     @GetMapping("/api/pages/{type}")
-    @Operation(summary = "Получить статическую страницу по типу")
+    @Operation(summary = "Get page by type (about/delivery/contacts)")
     public StaticPageModel getPageByType(@PathVariable String type) {
         PageType pageType = PageTypeUtils.fromPathValue(type);
         return staticPageService.getByType(pageType);
     }
 
     @GetMapping("/api/about")
-    @Operation(summary = "Получить страницу О нас")
+    @Operation(summary = "Get page about data")
     public StaticPageModel getAboutPage() {
         return staticPageService.getByType(PageType.ABOUT);
     }
 
     @GetMapping("/api/delivery")
-    @Operation(summary = "Получить страницу Доставка")
+    @Operation(summary = "Get page delivery data")
     public StaticPageModel getDeliveryPage() {
         return staticPageService.getByType(PageType.DELIVERY);
     }
 
     @GetMapping("/api/contacts")
-    @Operation(summary = "Получить страницу Контакты")
+    @Operation(summary = "Get page contacts data")
     public StaticPageModel getContactsPage() {
         return staticPageService.getByType(PageType.CONTACTS);
     }

@@ -17,7 +17,13 @@ public record OrderResponse(
         String customerName,
 
         @Schema(description = "Customer phone number", example = "+996700123456")
-        String phone,
+        String customerPhone,
+
+        @Schema(description = "Customer phone number", example = "+996700123456")
+        String mainPhone,
+
+        @Schema(description = "Requested delivery date and time", example = "2026-04-20T18:30:00")
+        LocalDateTime deliveryDateTime,
 
         @Schema(description = "Delivery address", example = "Bishkek, Chuy Avenue 120, apartment 15")
         String deliveryAddress,

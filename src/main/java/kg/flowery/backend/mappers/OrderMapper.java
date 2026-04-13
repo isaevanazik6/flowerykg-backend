@@ -13,7 +13,9 @@ public class OrderMapper {
         return new OrderResponse(
                 order.getId(),
                 order.getCustomerName(),
-                order.getPhone(),
+                order.getCustomerPhone(),
+                order.getMainPhone(),
+                order.getDeliveryDateTime(),
                 order.getDeliveryAddress(),
                 order.getComment(),
                 order.getStatus(),

@@ -1,15 +1,14 @@
 package kg.flowery.backend.utils;
 
 import kg.flowery.backend.enums.PageType;
+import lombok.experimental.UtilityClass;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.server.ResponseStatusException;
 
 import java.util.Arrays;
 
+@UtilityClass
 public final class PageTypeUtils {
-
-    private PageTypeUtils() {
-    }
 
     public static PageType fromPathValue(String value) {
         if (value == null || value.isBlank()) {
@@ -26,4 +25,5 @@ public final class PageTypeUtils {
                         "Unsupported page type: %s".formatted(value)
                 ));
     }
+
 }

@@ -16,13 +16,13 @@ public class BouquetController {
     private final BouquetService bouquetService;
 
     @GetMapping
-    @Operation(summary = "Получить все букеты")
+    @Operation(summary = "Get all bouquets")
     public List<BouquetModel> getBouquets() {
         return bouquetService.getAll();
     }
 
     @GetMapping("/{id}")
-    @Operation(summary = "Получить букет по id")
+    @Operation(summary = "Get a bouquet by id")
     public BouquetModel getBouquetById(@PathVariable Long id) {
         return bouquetService.getById(id);
     }

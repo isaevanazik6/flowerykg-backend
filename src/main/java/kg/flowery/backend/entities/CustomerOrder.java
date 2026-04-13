@@ -40,10 +40,16 @@ public class CustomerOrder {
     private String customerName;
 
     @Column(nullable = false, length = 30)
-    private String phone;
+    private String customerPhone;
+
+    @Column(nullable = false, length = 30)
+    private String mainPhone;
 
     @Column(nullable = false, length = 255)
     private String deliveryAddress;
+
+    @Column(name = "delivery_date_time", nullable = false)
+    private LocalDateTime deliveryDateTime;
 
     @Column(length = 500)
     private String comment;

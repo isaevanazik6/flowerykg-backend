@@ -18,7 +18,7 @@ public class CategoryController {
     private final CategoryService categoryService;
 
     @GetMapping
-    @Operation(summary = "Получить все категории")
+    @Operation(summary = "Get all categories")
     public List<CategoryModel> getCategories() {
         return categoryService.getAll();
     }

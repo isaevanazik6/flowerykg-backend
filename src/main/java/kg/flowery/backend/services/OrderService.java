@@ -31,7 +31,9 @@ public class OrderService {
     public OrderResponse createOrder(CreateOrderRequest request) {
         CustomerOrder order = CustomerOrder.builder()
                 .customerName(request.customerName().trim())
-                .phone(request.phone().trim())
+                .customerPhone(request.customerPhone().trim())
+                .mainPhone(request.mainPhone().trim())
+                .deliveryDateTime(request.deliveryDateTime())
                 .deliveryAddress(request.deliveryAddress().trim())
                 .comment(request.comment() == null ? null : request.comment().trim())
                 .status(OrderStatusEnum.NEW)

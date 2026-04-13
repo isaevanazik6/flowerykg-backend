@@ -18,7 +18,7 @@ public class ReviewController {
     private final ReviewService reviewService;
 
     @GetMapping
-    @Operation(summary = "Получить все отзывы")
+    @Operation(summary = "Get all reviews")
     public List<ReviewModel> getReviews() {
         return reviewService.getAll();
     }
